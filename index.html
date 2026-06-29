@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PhotoPort — Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 32px 20px 64px;
+    color: #1a1a1a;
+    background: #ffffff;
+  }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e6e6e6; background: #121212; }
+    a { color: #6db3ff; }
+    code { background: #2a2a2a; }
+  }
+  h1 { font-size: 1.9rem; margin-bottom: 4px; }
+  h2 { font-size: 1.25rem; margin-top: 2em; border-bottom: 1px solid rgba(128,128,128,.25); padding-bottom: 4px; }
+  h3 { font-size: 1.05rem; margin-top: 1.4em; }
+  .updated { color: #777; font-size: .9rem; margin-bottom: 1.5em; }
+  ul { padding-left: 1.2em; }
+  li { margin: .3em 0; }
+  code { background: #f0f0f0; padding: 1px 5px; border-radius: 4px; font-size: .9em; }
+  a { color: #1565c0; }
+</style>
+</head>
+<body>
+
+<h1>PhotoPort — Privacy Policy</h1>
+<p class="updated">Last updated: June 30, 2026</p>
+
+<p>PhotoPort (&ldquo;the app&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;) is developed by the
+<strong>Photo Port Team</strong>. This policy explains what data the app handles and your choices.</p>
+
+<h2>Summary</h2>
+<ul>
+  <li>We collect the <strong>email address</strong> of your account (used only to sign you in and pair your devices).</li>
+  <li>Your <strong>photos and videos are never uploaded to our servers.</strong> They are transferred directly between your own devices on your local network, or to a USB drive you connect &mdash; peer to peer.</li>
+  <li>We store a small amount of <strong>device and usage information</strong> to let your devices find and pair with each other.</li>
+  <li>You can <strong>delete your account and all associated data at any time</strong> from within the app.</li>
+</ul>
+
+<h2>What we collect and why</h2>
+
+<h3>Account information</h3>
+<ul>
+  <li><strong>Email address</strong>, via Google Sign-In or email/password (Firebase Authentication). Used to authenticate you and to group your devices under one account. We do not use it for advertising and do not sell it.</li>
+</ul>
+
+<h3>Device &amp; pairing information (stored in Google Firebase / Firestore)</h3>
+<ul>
+  <li><strong>Device name</strong>, <strong>platform</strong>, <strong>local network address (LAN IP/port)</strong>, a <strong>public key</strong> for encrypting transfers, your <strong>active paired-device</strong> selection, and a <strong>last-seen timestamp</strong>.</li>
+  <li>Purpose: to let your signed-in devices discover and securely pair with each other. This data is visible only to your own account.</li>
+</ul>
+
+<h3>Usage statistics</h3>
+<ul>
+  <li>Aggregate counters such as <strong>number of files and total bytes</strong> you have offloaded or reclaimed. Used to show your own storage savings in the app.</li>
+</ul>
+
+<h3>Photos and videos</h3>
+<ul>
+  <li>The app requests access to your photos and videos so it can <strong>back them up (offload) to your other paired device or to a USB drive, and create smaller on-device preview copies.</strong></li>
+  <li><strong>These files are not sent to us or to any third-party server.</strong> They move directly between your devices over your local network, or to storage you physically connect. We never receive, store, or have access to your media.</li>
+</ul>
+
+<h2>Permissions we request</h2>
+<ul>
+  <li><strong>Photos and videos</strong> (<code>READ_MEDIA_IMAGES</code> / <code>READ_MEDIA_VIDEO</code> / selected media): to read the media you choose to offload and to manage preview copies. The app does not access your audio/music files.</li>
+  <li><strong>Network / Wi-Fi state, multicast:</strong> to discover your paired devices on the local network.</li>
+  <li><strong>Foreground service / notifications:</strong> to keep a media transfer running and show its progress while the app is in the background.</li>
+  <li><strong>Camera:</strong> to scan a pairing QR code (optional).</li>
+  <li><strong>USB host (optional):</strong> to detect a connected USB drive you choose to use as a backup target; the drive is accessed only through Android&rsquo;s Storage Access Framework after you explicitly grant it.</li>
+</ul>
+
+<h2>Third-party services</h2>
+<ul>
+  <li><strong>Google Firebase</strong> (Authentication and Cloud Firestore) &mdash; provides sign-in and the device-pairing directory. Firebase&rsquo;s handling of data is governed by Google&rsquo;s Privacy Policy:
+  <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></li>
+</ul>
+<p>We do not use third-party advertising or analytics SDKs.</p>
+
+<h2 id="data-deletion">Data retention and deletion</h2>
+<ul>
+  <li>Device and usage records persist while your account exists.</li>
+  <li><strong>In-app deletion:</strong> open the account menu (tap your avatar) &rarr; <strong>Delete account</strong>. This permanently removes your account and all associated data &mdash; your device records and usage statistics &mdash; and unpairs your devices. Your photos and videos on your phone are not affected.</li>
+  <li><strong>Web deletion request:</strong> if you can&rsquo;t access the app, request deletion by emailing <a href="mailto:photo.port.support@gmail.com">photo.port.support@gmail.com</a> and we will delete your account data within 30 days.</li>
+</ul>
+
+<h2>Children&rsquo;s privacy</h2>
+<p>PhotoPort is not directed to children under 13 (or the equivalent minimum age in your jurisdiction) and we do not knowingly collect their data.</p>
+
+<h2>Changes to this policy</h2>
+<p>We may update this policy; material changes will be reflected by the &ldquo;Last updated&rdquo; date above.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy or your data:
+<a href="mailto:photo.port.support@gmail.com">photo.port.support@gmail.com</a></p>
+
+</body>
+</html>
