@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PhotoPort Beta — Support</title>
+<style>
+  :root {
+    --bg: #ffffff; --fg: #1a1a1a; --muted: #5c5c5c;
+    --rule: #e3e3e3; --accent: #1b6b3a; --card: #f6f7f6;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #14161a; --fg: #e8e8e8; --muted: #a0a4ab;
+      --rule: #2b2f36; --accent: #5fb87f; --card: #1b1f25;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 2.5rem 1.25rem 5rem;
+    background: var(--bg); color: var(--fg);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+          Helvetica, Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  main { max-width: 43rem; margin: 0 auto; }
+  h1 { font-size: 1.8rem; line-height: 1.25; margin: 0 0 .4rem; letter-spacing: -.01em; }
+  h2 {
+    font-size: 1.25rem; margin: 2.6rem 0 .8rem; padding-top: 1.4rem;
+    border-top: 1px solid var(--rule); letter-spacing: -.005em;
+  }
+  h3 { font-size: 1.02rem; margin: 1.7rem 0 .5rem; color: var(--accent); }
+  .updated { color: var(--muted); font-size: .92rem; margin: 0 0 1.8rem; }
+  p, li { margin: .6rem 0; }
+  ul { padding-left: 1.25rem; }
+  a { color: var(--accent); }
+  strong { font-weight: 600; }
+  .summary {
+    background: var(--card); border: 1px solid var(--rule);
+    border-radius: 12px; padding: .6rem 1.15rem 1rem; margin: 1.5rem 0 0;
+  }
+  .summary h2 { border: 0; padding-top: .6rem; margin-top: .6rem; font-size: 1.1rem; }
+  footer {
+    margin-top: 3rem; padding-top: 1.4rem; border-top: 1px solid var(--rule);
+    color: var(--muted); font-size: .9rem;
+  }
+</style><style>
+  .lead { font-size: 1.05rem; color: var(--muted); margin-bottom: 1.8rem; }
+  .contact {
+    background: var(--card); border: 1px solid var(--rule);
+    border-radius: 12px; padding: 1.1rem 1.2rem; margin: 1.6rem 0;
+  }
+  .contact p { margin: .3rem 0; }
+  dt { font-weight: 600; margin: 1.5rem 0 .35rem; }
+  dd { margin: 0 0 .5rem; }
+  .nav { margin-top: 2.5rem; font-size: .92rem; }
+</style>
+</head>
+<body>
+<main>
+
+<h1>PhotoPort Beta — Support</h1>
+<p class="lead">Move photos and videos between your own devices, directly over
+your local network. Nothing is uploaded to anyone's servers.</p>
+
+<div class="contact">
+  <p><strong>Need help?</strong> Email
+  <a href="mailto:photo.port.support@gmail.com">photo.port.support@gmail.com</a>.</p>
+  <p>We usually reply within two working days. Telling us your device model,
+  your OS version, and what you saw on screen makes it far quicker to help.</p>
+</div>
+
+<h2>Getting started</h2>
+
+<dl>
+<dt>PhotoPort needs two devices</dt>
+<dd>The app transfers files directly between two devices you own — there is no
+cloud in the middle. Install it on both, sign in to the same account on each,
+and pair them. One device on its own can still use Save Space (below), but
+transfers need a partner.</dd>
+
+<dt>Pairing</dt>
+<dd>Open the app on both devices. On one, tap <strong>Scan QR code</strong>; on
+the other, tap <strong>Show my QR code</strong>. Point the first at the second.
+Pairing is symmetric — once it succeeds, either device can send to the other.</dd>
+
+<dt>Both devices must be on the same network</dt>
+<dd>Same Wi-Fi, and it must be a network that allows devices to talk to each
+other. Guest networks and some public Wi-Fi block this and pairing will not
+find anything.</dd>
+
+<dt>Allow the local network prompt</dt>
+<dd>On iOS the app asks for permission to find devices on your local network.
+If you decline it, the app cannot see your other device at all. You can change
+it later in <strong>Settings → PhotoPort Beta → Local Network</strong>.</dd>
+</dl>
+
+<h2>Common problems</h2>
+
+<dl>
+<dt>My devices can't find each other</dt>
+<dd>Check all three: both on the same Wi-Fi, local network permission granted
+on iOS, and both signed in to the same account. If the network is a guest or
+corporate one, try a home network or a personal hotspot — many public networks
+deliberately stop devices from seeing each other.</dd>
+
+<dt>Transfers stop when I lock my iPhone</dt>
+<dd>Uploads already under way keep going after the screen locks, but iOS stops
+the app from preparing new files after a short while. Backup continues in
+stages: each time the system wakes the app, another batch goes. Leaving the app
+open and the screen on is the fastest way to move a large backlog.</dd>
+
+<dt>My iPhone can't receive while it's in my pocket</dt>
+<dd>iOS does not let any app listen for incoming connections while it is
+suspended. To receive files on an iPhone, bring the app to the foreground.
+Sending in the background does work.</dd>
+
+<dt>A video takes a few seconds to start playing</dt>
+<dd>The first play of a video stored on the other device has to copy it out of
+that device's photo library, which takes a moment. It is quicker afterwards. If
+the file is in iCloud with "Optimise Storage" on, it may need downloading
+first.</dd>
+
+<dt>I reinstalled the app and my pairings are gone</dt>
+<dd>Reinstalling can replace the identity key that pairing is built on, and the
+other device will no longer recognise this one. Pair the two devices again.</dd>
+</dl>
+
+<h2>Save Space</h2>
+<dl>
+<dt>What it does</dt>
+<dd>Finds photos and videos on your device that can be made smaller, shows how
+much space each would free, and compresses the ones you choose.</dd>
+
+<dt>It works on a single device</dt>
+<dd>You do not need a paired device to use Save Space. If a file has no backup
+on another device, the app tells you clearly before you compress it, because
+the original quality cannot be recovered afterwards.</dd>
+
+<dt>Where files that were backed up go</dt>
+<dd>A file backed up to your other device stays there at full quality. Deleting
+the copy on your phone afterwards does not lose it.</dd>
+</dl>
+
+<h2>Your account and data</h2>
+<dl>
+<dt>Deleting your account</dt>
+<dd>Tap your avatar → <strong>Delete account</strong>. This removes your
+account, your device records and your usage statistics, and unpairs your
+devices. Photos and videos on your phone are untouched. If you cannot reach the
+app, email us and we will delete your account data within 30 days.</dd>
+
+<dt>What we can and cannot see</dt>
+<dd>We never receive your photos or videos — they go straight from one of your
+devices to the other. We store your account email, an account identifier, and a
+small record per device so your devices can find each other. There are no
+advertising or analytics SDKs in the app.</dd>
+</dl>
+
+<p class="nav"><a href="../">Privacy policy</a></p>
+
+<footer>PhotoPort Beta — Photo Port Team ·
+<a href="mailto:photo.port.support@gmail.com">photo.port.support@gmail.com</a></footer>
+
+</main>
+</body>
+</html>
